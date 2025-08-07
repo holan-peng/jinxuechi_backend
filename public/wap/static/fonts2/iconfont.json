@@ -1,0 +1,37 @@
+{
+  "id": "3189400",
+  "name": "jinxuechi",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "437515",
+      "name": "store",
+      "font_class": "store",
+      "unicode": "e722",
+      "unicode_decimal": 59170
+    },
+    {
+      "icon_id": "4766886",
+      "name": "car",
+      "font_class": "car",
+      "unicode": "e7d7",
+      "unicode_decimal": 59351
+    },
+    {
+      "icon_id": "5262053",
+      "name": "employees_icon",
+      "font_class": "employees_icon",
+      "unicode": "e603",
+      "unicode_decimal": 58883
+    },
+    {
+      "icon_id": "10917564",
+      "name": "oil-fill",
+      "font_class": "oil-fill",
+      "unicode": "e70a",
+      "unicode_decimal": 59146
+    }
+  ]
+}

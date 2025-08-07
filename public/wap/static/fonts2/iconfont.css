@@ -1,0 +1,31 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 3189400 */
+  src: url('~@/static/fonts2/iconfont.woff2?t=1645090278168') format('woff2'),
+       url('~@/static/fonts2/iconfont.woff?t=1645090278168') format('woff'),
+       url('~@/static/fonts2/iconfont.ttf?t=1645090278168') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-store:before {
+  content: "\e722";
+}
+
+.icon-car:before {
+  content: "\e7d7";
+}
+
+.icon-employees_icon:before {
+  content: "\e603";
+}
+
+.icon-oil-fill:before {
+  content: "\e70a";
+}
+

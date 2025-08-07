@@ -1,0 +1,25 @@
+<?php
+
+
+namespace app\common\model\wechat;
+
+use app\common\model\base\A3Mall;
+
+class Qrcode extends A3Mall {
+
+    protected $name = "wechat_qrcode";
+
+    public function getList($condition=[],$size=10,$page=1){
+        $count = $this->where($condition)->count();
+        $data = $this->where($condition)->order('id','desc')->paginate($size);
+
+        return [
+            "count"=>$count,
+            "data"=>$data->items()
+        ];
+    }
+
+//    public function getCreateTimeAttr($value){
+//        return date("Y-m-d H:i:s",$value);
+//    }
+}

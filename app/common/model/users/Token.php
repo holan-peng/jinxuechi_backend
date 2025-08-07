@@ -1,0 +1,36 @@
+<?php
+
+
+namespace app\common\model\users;
+
+use app\common\model\base\A3Mall;
+
+class Token extends A3Mall {
+
+    protected $name = "users_token";
+
+    protected $type = [
+        "id"=>"integer",
+        "user_id"=>"integer",
+        "referer"=>"integer",
+        "type"=>"integer",
+        "expire_time"=>"integer"
+    ];
+
+    public function setTokenAttr($value){
+        return strip_tags(trim($value));
+    }
+
+    public function setBrandAttr($value){
+        return strip_tags(trim($value));
+    }
+
+    public function setModelAttr($value){
+        return strip_tags(trim($value));
+    }
+
+    public function setIpAttr($value){
+        return strip_tags(trim($value));
+    }
+
+}
